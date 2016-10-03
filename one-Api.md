@@ -99,6 +99,41 @@ eg."2016-05"
             has_audio:true
          },
          {  
+            content_id:"1539",
+            hp_title:"不老的星星",
+            hp_makettime:"2016-09-24 21:00:00",
+            guide_word:"十五岁的一切，都应该是一场秘密。",
+            author:[  
+               {  
+                  user_id:"4814921",
+                  user_name:"郑执",
+                  web_url:"http://image.wufazhuce.com/FgN24DwFxg7HZACRAk8t93EsDzbn",
+                  desc:"郑执，作家、编剧。@郑执",
+                  wb_name:"郑执"
+               }
+            ],
+            has_audio:true
+         }
+      ],
+      serial:[  
+         {  
+            id:"183",
+            serial_id:"33",
+            number:"3",
+            title:"玩家·第三话",
+            excerpt:"什么叫做好好表现？是指再也不提出“发一笔横财”这种荒唐的事件，还是不管事件多荒唐都努力完成它？陆仁甲自己也没想明白。",
+            read_num:"27400",
+            maketime:"2016-10-01 21:00:00",
+            author:{  
+               user_id:"4813765",
+               user_name:"夜X",
+               web_url:"http://image.wufazhuce.com/Fkr-24izoJEPeeKJ0Zwga9xB325N",
+               desc:"作家，编剧。公众号：不投币故事贩卖机"
+            },
+            has_audio:false
+         },
+         
+         {  
             id:"173",
             serial_id:"32",
             number:"13",
@@ -123,7 +158,8 @@ eg."2016-05"
             answer_content:"没有人想要去探寻生活的意义，也没有人想要去要求更多，毕竟，女孩们都在抢着做一件看上去很有逻辑的事：在正确的年龄做正确的事情。",
             question_makettime:"2016-10-03 21:00:00"
          },
-        {  
+
+         {  
             question_id:"1482",
             question_title:"你做过哪些“酷到没朋友”的事？",
             answer_title:"网友答@一个App工作室 ：",
