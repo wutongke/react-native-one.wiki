@@ -73,7 +73,7 @@ eg."2016-05"
 ```
 
 
-## 阅读banner详情
+## 阅读列表
 > http://v3.wufazhuce.com:8000/api/reading/index/{107}
 
 返回：
