@@ -63,3 +63,19 @@ date:
 	}
 }
 ```
+## music location
+api:https://api.lostg.com/music/xiami/songs/{music_id}
+data:
+```
+{
+    "album": "Beyond Here Lies Nothin' - The Collection", 
+    "album_pic": "http://img.xiami.net/images/album/img70/10170/5496001375348916_2.jpg", 
+    "singer": "Bob Dylan", 
+    "album_pic_m": "http://img.xiami.net/images/album/img70/10170/5496001375348916_1.jpg", 
+    "lyric": "", 
+    "location": "http://m5.file.xiami.com/170/10170/549600/1771388737_3804801_l.mp3?auth_key=b79ef347477b9f3c1b34fcb0a9d1db61-1477364400-0-null", 
+    "title": "Blowin In The Wind", 
+    "album_pic_l": "http://img.xiami.net/images/album/img70/10170/5496001375348916.jpg"
+}
+```
+字段中的location为mp3下载地址
